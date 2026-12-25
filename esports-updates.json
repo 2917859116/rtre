@@ -1,1 +1,1 @@
-{"reinstall":{"version":"5.0","url":"","notes":"1. 版本号统一升级为 5.0\n2. 新增暂停所有更新开关\n3. 优化更新通知与推送体验","updated":"2026-12-25 14:14"},"pe_maintain":{"version":"1.1.0","url":"https://github.com/2917859116/rtre","notes":"1. 新增临时进入 PE（一次性启动）\n2. 优化 U 盘/移动硬盘选择弹窗\n3. 新增电竞风版本更新通知"},"paused":false}
+{"reinstall":{"version":"5.0","url":"","notes":"1. 版本号统一升级为 5.0\n2. 新增暂停所有更新开关\n3. 优化更新通知与推送体验","updated":"2026-12-25 14:14"},"pe_maintain":{"version":"5.0","url":"","notes":"1. 版本号统一升级为 5.0\n2. 新增临时进入 PE 与 U 盘选择优化\n3. 新增暂停所有更新开关","updated":"2026-12-25 14:14"},"paused":false}
